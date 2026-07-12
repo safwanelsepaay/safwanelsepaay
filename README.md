@@ -105,6 +105,7 @@ Developed an end-to-end data analytics platform using Python (Pandas) and SQL, a
 
 ## Get in Touch
 
+- **Portfolio**: [safwanelsepaay.github.io](https://safwanelsepaay.github.io/)
 - **LinkedIn**: [safwan-elsepaay0](https://linkedin.com/in/safwan-elsepaay0)
 - **GitHub**: [@safwanelsepaay](https://github.com/safwanelsepaay)
 - **Email**: [safwanelsepaay@gmail.com](mailto:safwanelsepaay@gmail.com)
